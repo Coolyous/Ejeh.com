@@ -3,8 +3,22 @@
     padding: 0;
 }
 
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.container {
+    padding-top: 60px
+}
+
 .navbar-div {
     width: 100%;
+    padding-block: 10px;
+    background-color: white;
     display: flex;
     align-items: center;
     justify-content: space-between; 
@@ -58,9 +72,10 @@
 }
 
 .nav-links {
+    margin-inline: auto;
     list-style: none;
     display: flex;
-    margin-right: 10px;
+    margin-right: 45px;
     flex-direction: row-reverse;
     gap: 2rem;
 }
@@ -98,10 +113,10 @@
 
 .main {
     width: 100%; 
-    background: linear-gradient(to top,rgba(0, 138, 73, 0.93)),url(Ghabos.png);
+    background: linear-gradient(to top,rgba(0, 138, 73, 0.93)),url(/Pictures/Ghabos.png);
     background-position: center;
     background-size:cover;
-    height: 100vh; 
+    height: auto; 
     margin: 0;  
     padding: 0;
 }
@@ -112,10 +127,12 @@
     align-items: center;
 }
 
-.text-parent {
+.hero {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 80px;
     margin-top: 4rem;
 }
 
@@ -145,6 +162,77 @@
     border-radius: 50%;
     margin: 20px;
     
+}
+
+.logo-outbox {
+    width: calc(100% - 50px);
+    margin-bottom: 50px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(89, 223, 12, 0.75);
+    border-radius: 30px;
+    height: auto;
+}
+
+.product {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    border: 3px solid rgb(5, 177, 19);
+}
+
+.logo-product {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-presentation {
+    width: 120px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 100%;
+    border: 3px solid rgb(5, 177, 19);
+}
+
+.carousel {
+    margin: 20px auto;
+    width: 90%;
+    border-radius: 12px;
+    display: flex;
+    overflow: hidden;
+}
+
+.carousel::-webkit-scrollbar {
+    display: noe;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: spin 25s infinite linear;
+}
+
+.second-carousel {
+    animation-direction: reverse;
+}
+
+.card img {
+    display: block;
+}
+
+.card {
+    flex: 0 0 5em;
+    height: 3em;
+    font-size: 3rem;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+
 }
 
 footer {
@@ -211,7 +299,7 @@ footer {
         padding: 5rem 1.5rem;
 
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
         gap: 2rem;
 
         backdrop-filter: blur(10px);
@@ -233,7 +321,8 @@ footer {
 
     .nav-links {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        justify-content: center;
         gap: 1.7rem;
         margin: 0;
     }
@@ -259,4 +348,15 @@ footer {
         transform: translateY(-8px) rotate(-45deg);
     }
 
+}
+
+ /*انیمیشن کراسل*/
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+@keyframes spin-reverse {
+    from {translate: 0;}
+    to {translate: 100%;}
 }
