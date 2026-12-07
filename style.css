@@ -82,6 +82,8 @@
 
 .nav-links li a {
     position: relative;
+    padding: 0.5rem 1.5rem;
+    border-radius: 30px;
     font-size: 1.05;
     font-family: "Lalezar", sans-serif;
     text-decoration: none;
@@ -380,6 +382,13 @@ footer {
         margin: 0;
     }
 
+    .nav-links li a:hover {
+        background-color: #29e68e;
+        color: black;
+        border: 3px solid white;
+
+    }
+
     .sign-buttons {
         flex-direction: column;
         align-items: flex-start;
@@ -409,7 +418,7 @@ footer {
     from {translate: 0;}
     to {translate: -100%;}
 }
-
+ /*انیمیشن کراسل برعکس*/
 @keyframes spin-reverse {
     from {translate: 0;}
     to {translate: 100%;}
