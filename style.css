@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 .navbar {
@@ -82,7 +83,6 @@
 
 .nav-links li a {
     position: relative;
-    padding: 0.5rem 1.5rem;
     border-radius: 30px;
     font-size: 1.05;
     font-family: "Lalezar", sans-serif;
@@ -112,6 +112,7 @@
 .sign-in:hover {
     background: #008a49;
     box-shadow: 0 0 25px #008a49;
+    outline: 3px solid black;
 }
 
 .container-branch {
@@ -379,10 +380,11 @@ footer {
         align-items: center;
         justify-content: center;
         gap: 1.7rem;
-        margin: 0;
+        margin: 0px;
     }
 
     .nav-links li a:hover {
+        padding: 0.5rem 1.5rem;
         background-color: #29e68e;
         color: black;
         border: 3px solid white;
@@ -396,6 +398,9 @@ footer {
         margin: 0;
     }
 
+    .sign-in:hover {
+        outline: 3px solid white;
+    }
 
     /* تبدیل همبرگر به X */
 
