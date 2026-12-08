@@ -49,6 +49,7 @@
 }
 
 .def {
+    text-align: center;
     font-size: 1.15rem;
     font-family: "Lalezar", sans-serif;
     color: #008a49;
@@ -115,6 +116,97 @@
     outline: 3px solid black;
 }
 
+/*development-css*/
+.container-dp {
+    background: linear-gradient(
+        120deg,
+        #008a49,
+        #29e68e,
+        #03350e,
+        #008a49
+        );
+    background-size: 300% 300%;
+    animation: gradiantmove 8s ease infinite;
+    
+}
+.card-section-db {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-db {
+    width: 325px;
+    background-color: #059ff8;
+    border: 3px solid #008a49ed;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+
+}
+
+.card-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    padding: 12px;
+    border-radius: 50px 50px 0 50px;
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #29e68e;
+    z-index: 1;
+}
+
+.overlay::before,
+.overlay::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+    height: 40px;
+    width: 40px;
+    background-color: #29e68e;
+}
+
+.overlay::after {
+    border-radius: 0 25px 0 0;
+    background-color: #059ff8;
+}
+
+.card-image {
+    position: relative;
+    z-index: 2;
+}
+
+.card-image-content {
+    position: relative;
+}
+
+.card-content-db {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    font-family: "Vazirmatn", sans-serif;
+    z-index: 3;
+}
+
+.container-dp {
+    padding-top: 60px;
+}
+
+/*branch css*/
 .container-branch {
     background-color: #4cac29;
     display: flex;
@@ -214,7 +306,7 @@
 .logo {
     width: 150px;
     height: auto;
-    background: rgba(255, 255, 255, 0.75);
+    background: white;
     border-radius: 50%;
     margin: 20px;
     
@@ -427,4 +519,18 @@ footer {
 @keyframes spin-reverse {
     from {translate: 0;}
     to {translate: 100%;}
+}
+/*انیمیشن بکگراند طرح توسعه*/
+@keyframes gradiantmove {
+    0% {
+        background-color: 0% 50%;
+    }
+
+    50% {
+        background-color: 100% 50%;
+    }
+
+    100% {
+        background-color: 0% 50%;
+    }
 }
