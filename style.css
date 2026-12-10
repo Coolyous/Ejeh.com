@@ -276,6 +276,7 @@
     background-color: #29e68e;
     text-decoration: none;
     border-radius: 50px;
+    border: 3px solid white;
     margin-top: 16px;
     color: blue;
 }
