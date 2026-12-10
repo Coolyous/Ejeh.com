@@ -116,7 +116,28 @@
     outline: 3px solid black;
 }
 
-/*development-css*/
+/* about-us-css*/
+.au-container {
+    padding-top: 70px;
+}
+
+.about-us-text {
+    font-family: "Lalezar", sans-serif;
+    font-size: clamp(14px, 2vw, 20px);
+    margin-inline: 45px;
+}
+
+.about-us-text h3 {
+    text-align: center;
+}
+
+.about-us-text p {
+    margin-bottom: 15px;
+    text-align: justify;
+    direction: rtl;
+}
+
+/*development-plan-css*/
 .container-dp {
     background: linear-gradient(
         120deg,
