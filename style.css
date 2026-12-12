@@ -139,13 +139,8 @@
 
 /*development-plan-css*/
 .container-dp {
-    background: linear-gradient(
-        120deg,
-        #008a49,
-        #29e68e,
-        #03350e,
-        #008a49
-        );
+    background: linear-gradient(120deg,#008a49,
+    #29e68e,#2bdd07,#008a49);
     background-size: 300% 300%;
     animation: gradiantmove 8s ease infinite;
     
@@ -545,14 +540,14 @@ footer {
 /*انیمیشن بکگراند طرح توسعه*/
 @keyframes gradiantmove {
     0% {
-        background-color: 0% 50%;
+        background-position: 0% 50%;
     }
 
     50% {
-        background-color: 100% 50%;
+        background-position: 100% 50%;
     }
 
     100% {
-        background-color: 0% 50%;
+        background-position: 0% 50%;
     }
 }
