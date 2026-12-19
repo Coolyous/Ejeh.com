@@ -1,3 +1,10 @@
+:root {
+    --radios-lg: 28px;
+    --radios-md: 16px;
+    --radios-sm: 12px;
+    --shadow: 0 20px 45px -20px rgba(22, 33, 61, 0.25);
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -116,6 +123,66 @@
     outline: 3px solid black;
 }
 
+/* branch-detail css */
+
+.container-bd {
+    padding-top: 140px;
+    padding-bottom: 70px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+.card-bd {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    width: 100%;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow:0 24px 60px rgba(40, 40, 90, 0.25);
+}
+
+.thumbs {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+
+.thumbs img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 12px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    opacity: 0.85;
+    transition: 0.15s;
+}
+
+.thumbs img.active{
+    border-color: #059ff8;
+    opacity: 1;
+}
+
+.gallery{
+    background-color: #29e68e;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.main-img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 18px;
+    object-fit: cover;
+    display: block;
+}
+
+
 /* about-us-css*/
 .au-container {
     padding-top: 70px;
@@ -142,7 +209,7 @@
     background: linear-gradient(120deg,#008a49,
     #29e68e,#2bdd07,#008a49);
     background-size: 300% 300%;
-    animation: gradiantmove 8s ease infinite;
+    animation: gradiantmove 8s linear infinite;
     
 }
 .card-section-db {
@@ -261,7 +328,7 @@
 }
 
 .branch-content p {
-    font-size: 15px;
+    font-size: 20px;
     line-height: 1.3;
 }
 
