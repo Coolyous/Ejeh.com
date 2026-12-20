@@ -130,6 +130,7 @@
     box-sizing: border-box;
     display: flex;
     justify-content: center;
+    font-family: "Lalezar", sans-serif;
 }
 
 .card-bd {
@@ -137,7 +138,6 @@
     grid-template-columns: 1fr 1fr;
     max-width: 1000px;
     width: 100%;
-    border-radius: 28px;
     overflow: hidden;
     box-shadow:0 24px 60px rgba(40, 40, 90, 0.25);
 }
@@ -181,6 +181,45 @@
     display: block;
 }
 
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.branch-info {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    grid-template-columns: repeat(3,1fr);
+    background-color: #05f89b96;
+}
+
+.branch-name h2 {
+    font-size: clamp(0.90rem, 4vw, 1.25rem);
+    padding-top: 20px;
+}
+
+.delivery-amount {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu button {
+    padding: 5px;
+    background-color: #008a49;
+    font-size: 20px;
+    font-family: "Lalezar", sans-serif;
+    border-radius: 30px;
+}
 
 /* about-us-css*/
 .au-container {
@@ -592,6 +631,14 @@ footer {
     }
 
     /* جزئیات شعبه */
+    .card-bd {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .branch-info {
+        gap: 20px;
+    }
 }
 
  /*انیمیشن کراسل*/

@@ -19,4 +19,4 @@ thumbs.forEach(function (img) {
         document.querySelector("#thumbs .active").classList.remove("active");
         img.classList.add("active");
     });
-}); 
+});
