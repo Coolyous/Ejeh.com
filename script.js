@@ -1,5 +1,12 @@
 const navbarToggle = document.querySelector('.navbar-toggle');
 const mobileMenu = document.querySelector('.mobile-menu');
+
+
+navbarToggle.addEventListener('click', () => {
+    navbarToggle.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+});
+
 const main = document.getElementById("mainImg");
 const thumbs = document.querySelectorAll("#thumbs img");
 
@@ -13,8 +20,3 @@ thumbs.forEach(function (img) {
         img.classList.add("active");
     });
 }); 
-
-navbarToggle.addEventListener('click', () => {
-    navbarToggle.classList.toggle('active');
-    mobileMenu.classList.toggle('active');
-});
