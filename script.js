@@ -20,3 +20,30 @@ thumbs.forEach(function (img) {
         img.classList.add("active");
     });
 });
+
+const modal = document.getElementById("modal");
+const track = document.getElementById("track");
+
+let index = 0;
+
+document.getElementById("openBtn").onclick = function () {
+    modal.classList.add("open");
+};
+
+document.getElementById("closeBtn").onclick = function () {
+    modal.classList.remove("open")
+};
+
+function showSlide() {
+    track.style.transform = "translateX(" +(-index * 100) +"%)";
+}
+
+document.getElementById("nextBtn").onclick = function () {
+    index = (index + 1) % track.children.length;
+    showSlide();
+};
+
+document.getElementById("prevBtn").onclick = function () {
+    index = (index - 1 + track.children.length) % track.children.length;
+    showSlide();
+};

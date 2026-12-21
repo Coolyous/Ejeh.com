@@ -16,7 +16,7 @@
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 999;
 }
 
 .container {
@@ -219,6 +219,69 @@
     font-size: 20px;
     font-family: "Lalezar", sans-serif;
     border-radius: 30px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.4s;
+    z-index: 1000;
+}
+
+.modal.open {
+    visibility: visible;
+    opacity: 1;
+}
+
+.box {
+    position: relative;
+    background: #05f89b96;
+    width: 80%;
+    height: fit-content;
+    max-width: 500px;
+    transform: translateY(-100px);
+    transition: 0.4s;
+}
+
+.modal.open .box {
+    transform: translateY(0);
+}
+
+.slider {
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    transition: 0.5s;
+}
+
+.track img {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+#closeBtn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    z-index: 1;
+
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
 }
 
 /* about-us-css*/
