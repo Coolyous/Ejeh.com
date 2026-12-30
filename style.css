@@ -123,6 +123,74 @@
     outline: 3px solid black;
 }
 
+/* provinces css*/
+
+.province-body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.province * {
+    font-family: "Lalezar", sans-serif;
+}
+
+.province-container {
+    flex: 1;
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+
+.provinces h1 {
+    text-align: right;
+}
+
+.filter {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+
+.filter input {
+    flex: 1;  
+    min-width: 220px; 
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 14px;
+}
+
+.card-province {
+    background: #29e68e;
+    border-right: 4px solid #059ff8;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.card-province h2 {
+    margin: 0 0 6px;
+    font-size: 1.1rem;
+}
+
+.card-province p {
+    margin: 4px 0;
+    color: #304d26;
+}
+
+.card-province a {
+    color: #008a49;
+    font-weight: 700;
+}
+
+.province-container {
+    width: calc(100% - 80px);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
 /* branch-detail css */
 
 .container-bd {

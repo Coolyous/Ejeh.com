@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه اصلی اجه</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap" rel="stylesheet"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-province">
+    <header class="navbar">
+        <div class="navbar-div">
+
+            <div class="logo-def">
+                <img src="./Pictures/Logo.png" alt="" class="navlogo">
+                <p class="def">اجه به معنای مادر</p>
+            </div>
+
+            <button class="navbar-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <div class="mobile-menu">
+                <ul class="nav-links">
+                    <li><a href="#">افتخارات</a></li>
+                    <li><a href="development-plan.html">طرح توسعه</a></li>
+                    <li><a href="#">وبلاگ</a></li>
+                    <li><a href="#">نماینده ها</a></li>
+                    <li><a href="about-us.html">درباره ما</a></li>
+                </ul>
+
+                <div class="sign-buttons">
+                    <a class="sign-in" href="branch.html">خرید از فروشگاه</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+    <main class="province" dir="rtl">
+        <div class="province-container">
+            <h1>نمایندگان استان ها</h1>
+            <div class="filter">
+            <input type="search" dir="rtl" id="search" placeholder="جست و جو نام، شهر یا استان" aria-label="جست و جو">
+            <select  id="province" aria-label="انتخاب استان">
+                <option value="">همه استان ها</option>
+            </select>
+            </div>
+        
+
+            <p class="count" id="count"></p>
+            <div class="list" id="list"></div>
+        </div>
+    </main>
+    <footer class="footy-province">
+        <div class="main-footy">
+            <div class="footer-content first">
+                <h3>ارتباط با ما</h3>
+                <p>Ejeh@gmail.com</p>
+                <p>شماره تماس:*********09</p>
+                <p>آدرس تولیدی شرکت:روستای آق قایه خیابان پولاد آباد</p>
+            </div>
+            <div class="footer-content second">
+                <h3>مارا دنبال کنید</h3>
+                <a href="https://www.instagram.com/ejeh.official?lqvp=bmVveWd2ZXVzOHBu"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
